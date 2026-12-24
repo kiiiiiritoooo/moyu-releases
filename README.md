@@ -2,17 +2,23 @@
 
 阅读小说、观看视频，也能把常用网页放进小窗。这里提供 Mac 和 Windows 的程序、版本说明与更新清单。
 
-## 下载 0.3.8
+## 下载 0.3.9
 
 | 系统 | 下载 | 安装方式 |
 | --- | --- | --- |
-| Windows 10 / 11 x64 | [安装包](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.8/Moyu-0.3.8-Windows-x64-Setup.exe) | 选择安装文件夹。只选盘符会自动新建 `moyu` 文件夹。 |
-| Windows 10 / 11 x64 | [便携版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.8/Moyu-0.3.8-Windows-x64.zip) | 完整解压后打开 `Moyu.exe`，请保留同目录下的加载库。 |
-| macOS 14 及以上 · Apple 芯片 | [Mac 版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.8/Moyu-0.3.8-macOS-arm64.zip) | 解压后将「墨鱼」放入可写的应用程序目录再打开。 |
+| Windows 10 / 11 x64 | [安装包](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.9/Moyu-0.3.9-Windows-x64-Setup.exe) | 选择安装文件夹。只选盘符会自动新建 `moyu` 文件夹。 |
+| Windows 10 / 11 x64 | [便携版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.9/Moyu-0.3.9-Windows-x64.zip) | 完整解压后打开 `Moyu.exe`，请保留同目录下的加载库。 |
+| macOS 14 及以上 · Apple 芯片 | [Mac 版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.9/Moyu-0.3.9-macOS-arm64.zip) | 解压后将「墨鱼」放入可写的应用程序目录再打开。 |
 
-[发布记录](https://github.com/kiiiiiritoooo/moyu-releases/releases) · [本版 SHA-256 校验值](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.8/SHA256SUMS.txt)
+[发布记录](https://github.com/kiiiiiritoooo/moyu-releases/releases) · [本版 SHA-256 校验值](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.9/SHA256SUMS.txt)
 
 Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/)。安装包未附带运行时。Windows 程序未做发布者签名，Mac 版使用临时签名，未经 Apple 公证。首次打开可能出现系统提示。
+
+## 这一版的变化
+
+- 首页保留手动置顶的顺序，本机已安装的应用排在其他网页和片源之前。
+- 检测到新版本后，首页齿轮右上角显示红点。点齿轮进入「隐私与设置」，查看版本号、更新大小和具体改动。
+- 0.3.9 起，分项说明下方可选「暂不更新」或「更新并重启」。点「跳过此版」可以关闭该版的自动提醒。已是最新版本时，点「本版更新」可回看说明。
 
 ## 找书和找片
 
@@ -31,6 +37,6 @@ Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.micros
 
 ## 以后怎么更新
 
-从 0.3.6 或更早版本升级，请先退出墨鱼，手动安装一次。从 0.3.7 起可直接在墨鱼里更新。墨鱼默认每天检查一次新版本，在「隐私与设置」里可以关闭、手动检查或跳过某个版本。只有确认「更新并重启」后才下载和替换程序，更新前请保存进度。
+从 0.3.6 或更早版本升级，请先退出墨鱼，手动安装一次。从 0.3.7 起可直接在墨鱼里更新。点「隐私与设置 → 检查更新」，查看改动后再决定。墨鱼默认每天检查一次新版本，在「隐私与设置」里可以关闭、手动检查或跳过某个版本。只有确认「更新并重启」后才下载和替换程序，更新前请保存进度。
 
 在线检查只请求版本清单。墨鱼会验证清单的 Ed25519 签名、包大小和 SHA-256。若需离线更新，把同一版本的 `stable.json` 和对应系统的 ZIP 放入同一文件夹，保留英文文件名，无需解压。进入「隐私与设置 → 本地更新…」选择清单即可。Windows 安装版也使用 Windows x64 的 ZIP 进行应用内升级。
