@@ -4,15 +4,13 @@
 
 ## 下载 0.3.10
 
-| 系统 | 下载 | 安装方式 |
-| --- | --- | --- |
-| Windows 10 / 11 x64 | [安装包](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/Moyu-0.3.10-Windows-x64-Setup.exe) | 首次使用推荐。下载后双击安装，按提示选择文件夹。 |
-| Windows 10 / 11 x64 | [便携版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/Moyu-0.3.10-Windows-x64.zip) | 无需安装。完整解压，保留同目录的 `WebView2Loader.dll`，打开 `Moyu.exe`。 |
-| macOS 14 及以上 · Apple 芯片 | [Mac 版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/Moyu-0.3.10-macOS-arm64.zip) | 解压后将「墨鱼」放入可写的应用程序目录再打开。 |
+- **[Windows 安装包](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/Moyu-0.3.10-Windows-x64-Setup.exe)**　Windows 10 / 11 x64，首次安装推荐。双击安装，可选文件夹。
+- **[Mac 版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/Moyu-0.3.10-macOS-arm64.zip)**　Apple 芯片，macOS 14 及以上。解压后拖入「应用程序」。
+- **[Windows 便携版](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/Moyu-0.3.10-Windows-x64.zip)**　Windows 10 / 11 x64，完整解压后运行，无需安装。
 
 [发布记录](https://github.com/kiiiiiritoooo/moyu-releases/releases) · [本版 SHA-256 校验值](https://github.com/kiiiiiritoooo/moyu-releases/releases/download/v0.3.10/SHA256SUMS.txt)
 
-Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/)。安装包未附带运行时。Windows 程序未做发布者签名，Mac 版使用临时签名，未经 Apple 公证。首次打开可能出现系统提示。
+Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/)。安装包未附带运行时。Windows 程序未做发布者签名，Mac 版使用临时签名，未经 Apple 公证。首次打开遇到系统提示时，参见[常见问题](#常见问题)。
 
 **已经装过墨鱼？** 点首页右上角的齿轮 →「检查更新」。0.3.10 加快了[广告小窗移开隐藏](#广告小窗)的响应，更新后仍需在小窗顶部点亮鼠标箭头才能开启。
 
@@ -20,7 +18,7 @@ Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.micros
 
 | 我想做什么 | 从哪里开始 |
 | --- | --- |
-| [第一次安装](#安装与首次启动) | 在上面的表格选一个下载项，无需登录 GitHub。 |
+| [第一次安装](#安装与首次启动) | 在上方选一个下载链接，无需登录 GitHub。 |
 | [读网页小说](#透明阅读) | 首页搜索框左侧选「小说」→ 输入书名 → 搜索 → 选来源 → 打开章节 →「透明阅读」。 |
 | [看网页视频](#播放样式) | 搜索框左侧选「视频」→ 搜片名 → 选来源 → 在网页开始播放 → 点绿色的「选择播放样式」。 |
 | [打开本地文件](#首页) | 首页「读小说」打开 TXT，「看视频」先选样式再选视频文件。 |
@@ -34,7 +32,7 @@ Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.micros
 ## 安装与首次启动
 
 - **Windows 安装包**　双击文件名以 `Setup.exe` 结尾的文件。点「浏览…」选文件夹，核对下方路径后点「安装」。只选 `D:\` 会新建 `D:\moyu`，选 `D:\我的工具` 就直接装在这个文件夹。完成后勾选「打开墨鱼」，点「完成」。以后可从开始菜单打开。
-- **Windows 便携版**　右键 ZIP →「全部解压」，打开解压后的文件夹，双击 `Moyu.exe`。不要只把 EXE 拖到桌面。
+- **Windows 便携版**　右键 ZIP →「全部解压」，打开解压后的文件夹，双击 `Moyu.exe`。请保留同目录下的 `WebView2Loader.dll`。
 - **Mac 版**　从苹果菜单打开「关于本机」，确认是 Apple M 系列芯片、macOS 14 或更高版本。解压 ZIP，把「墨鱼」拖进有写入权限的「应用程序」文件夹，再双击打开。当前没有 Intel 版。
 
 <details>
@@ -114,7 +112,7 @@ Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.micros
 <img src="guide/web.png" width="840" alt="网页视频工具栏，绿色的选择播放样式在第二排右侧">
 
 - **小房子和圆形箭头**　回网站首页、重新加载当前页。Mac 窗口较窄时，部分项会收进「…」。
-- **登录**　在网页内按平台要求扫码或登录。Mac 上点头像图标可查看登录保存方式。墨鱼内和系统浏览器里的登录可能不同。
+- **登录**　在网页内按平台要求扫码或登录。Mac 上点头像图标可查看登录保存方式，Windows 在「隐私与设置 → 网站数据」中查看。墨鱼内和系统浏览器里的登录可能不同。
 - **缩放**　默认随窗口适配，点「− / ＋」手动调整。点中间的百分比恢复自动适配。看不到百分比时先拉宽窗口。
 - **阅读或播放**　小说页面点「透明阅读」，视频或短剧页面点「选择播放样式」。先进入正文或启动播放器。网站在小窗中无法加载时，试试「浏览器打开」。
 
@@ -269,7 +267,7 @@ Windows 使用电脑已有的 [Microsoft Edge WebView2](https://developer.micros
 
 | 遇到的情况 | 先试这一步 |
 | --- | --- |
-| 不知道该下载哪个文件 | 首次安装用上方下载表，Windows 选安装包，Mac 选 Mac 版。GitHub 自动生成的 Source code 压缩包不能用来安装墨鱼。 |
+| 不知道该下载哪个文件 | 从上方的下载区选择 Windows 安装包或 Mac 版。GitHub 自动生成的 Source code 压缩包不能用来安装墨鱼。 |
 | Windows 提示缺少 WebView2 | 从[微软官网](https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/)获取 WebView2 常青运行时，安装后重新打开墨鱼。 |
 | Mac 提示无法验证开发者 | 先核对下载来源和文件，再参考 [Apple 的应用安全说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。无法确认来源或系统提示恶意软件时请停止打开。 |
 | 看不到透明阅读或播放样式 | 自定义网址先点铅笔核对「打开方式」。进入小说正文或视频播放页，窗口过窄时可先拉宽。 |
